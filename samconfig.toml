@@ -1,0 +1,20 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "patient-service-stack"
+resolve_s3 = true
+s3_prefix = "patient-service"
+region = "us-east-1"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = [
+    "DatabaseUrl=jdbc:mysql://userdbhcs.cvmsgs4e8tp2.eu-north-1.rds.amazonaws.com:3306/hcs_patient_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true",
+    "DatabaseUsername=root",
+    "DatabasePassword=Prakash12"
+]
+image_repositories = []
+
+[default.build.parameters]
+cached = true
+parallel = true
+

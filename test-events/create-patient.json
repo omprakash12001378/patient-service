@@ -1,0 +1,13 @@
+{
+  "httpMethod": "POST",
+  "path": "/api/patients",
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json"
+  },
+  "queryStringParameters": null,
+  "pathParameters": null,
+  "body": "{\"firstName\":\"John\",\"lastName\":\"Doe\",\"email\":\"john.doe@example.com\",\"phone\":\"1234567890\",\"dateOfBirth\":\"1990-01-01\",\"gender\":\"MALE\",\"address\":\"123 Main St\"}",
+  "isBase64Encoded": false
+}
+

@@ -1,0 +1,15 @@
+{
+  "httpMethod": "GET",
+  "path": "/api/patients/1",
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json"
+  },
+  "queryStringParameters": null,
+  "pathParameters": {
+    "proxy": "patients/1"
+  },
+  "body": null,
+  "isBase64Encoded": false
+}
+
